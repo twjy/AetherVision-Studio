@@ -1,0 +1,44 @@
+# 排除所有构建目录
+build*/
+*/build/*
+build-*
+Debug/
+Release/
+x64/
+x86/
+
+# 排除 Qt Creator 相关文件
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# 排除编译生成的文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.out
+*.app
+
+# 排除 IDE 特定文件
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+*.vcproj
+*.cmake
+
+# 排除 Git 相关文件（虽然 .git/ 默认被忽略，但明确声明更好）
+.git/
+.gitattributes
+.gitkeep
+
+# 排除系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
